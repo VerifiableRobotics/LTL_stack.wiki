@@ -35,6 +35,9 @@ You need the following dependencies to run LTL_stack:
 |tutorial_propositions.launch | Launch all the proposition files as defined in simple.yaml. |
 |tutorial_all.launch| Launch all the other launch files in the folder. An easy way to start running the example.
 
+#### Other Useful Information 
+* [[Proposition YAML File|Proposition YAML File]]
+* [[Setup Launch YAML File|Setup Launch YAML File]]
 
 #### How do you generate another example easily
 1. `rosrun controller_executor setup_launch_file_with_yaml.py [yaml_file_dir/yaml_file_name]`
