@@ -39,5 +39,3 @@ You need the following dependencies to run LTL_stack:
 * [[Proposition YAML File|Proposition YAML File]]: YAML file that specifies the correspondance of each proposition to a ROS file/program.
 * [[Setup Launch YAML File|Setup Launch YAML File]]: YAML file needed to automatically generate launch files.
 
-#### How do you generate another example easily
-1. `rosrun controller_executor setup_launch_file_with_yaml.py [yaml_file_dir/yaml_file_name]`
