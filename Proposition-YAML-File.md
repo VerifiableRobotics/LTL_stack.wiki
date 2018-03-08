@@ -12,7 +12,7 @@ The description of other fields in the file is as follows.
 * `node_subscribe_topic`: topic name that this node is subscribing to from the provably-correct controller determine an actuation status. It follows the format (/example_name/outputs/proposition name in slugs). **(For a system/robot (output) proposition)**
 * `pkg`: package name that the ROS program sits in
 * `filename`: file name of the ROS program
-* `parameters`(optional): if the ROS program is taking it parameters, you can specify them there.
+* `parameters`(optional): if the ROS program is taking in parameters, you can specify them here.
 
 Note that following this convention allows you to easily generate a launch file for all proposition nodes but it is not necessary. 
 
