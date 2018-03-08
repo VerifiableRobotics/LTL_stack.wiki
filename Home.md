@@ -11,6 +11,8 @@ You need the following dependencies to run LTL_stack:
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
 4. Try a simple example by running `roslaunch controller_executor tutorial_all.launch`
 
+![](./pics/turtlesim_example_startup.png)
+
 #### What's in the example folder
 |File | Description|
 |---| ---|
