@@ -8,3 +8,7 @@ Proposition YAML file defines files that correspond to each proposition. Here ar
 * `parameters`(optional): if the ROS program is taking it parameters, you can specify them there.
 
 Note that following this convention allows you to easily generate a launch file for all proposition nodes but it is not necessary. 
+
+Here is an example of a proposition YAML file.
+
+![](./pics/proposition_yaml_example.png)
