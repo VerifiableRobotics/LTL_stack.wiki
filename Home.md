@@ -1,12 +1,27 @@
-Welcome to the LTL_stack wiki! Below are some instructions to execute controllers synthesized from LTL with ROS.
+Welcome to the LTL_stack wiki!
+This stack consists of three packages that you can use with ROS to execute provably-correct robot controllers. 
+Please follow the instructions below to execute controllers synthesized from LTL with ROS.
 
 If you are interested in the theoretical portion of the work, you can refer to this [paper](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjYXRoZXJpbmVrYWl3ZW5nd29uZ3xneDoxNGI5NTY3Njg0YmM2MjYw)[1]. 
 
 _[1] Kai Weng Wong, Hadas Kress-Gazit, From High-level Task Specification to Robot Operating System (ROS) Implementation. IEEE International Conference on Robotic Computing (IRC2017). Taichung, Taiwan. 2017._
 
+# Package Overview
+### slugs_ros
+This is a wrapper of [slugs](https://github.com/VerifiableRobotics/slugs) to send and receive messages with ROS. 
+
+### controller_executor
+You can launch the a controller with slugs easily using this package.
+The controller node then waits for inputs and outputs to the controller.
+
+### rqt_mapping_and_analysis
+This package provides a graphical user interface (GUI) for users to map inputs and outputs of the controller to ROS nodes.
+The GUI also provides suggestions to modify the specification. 
+
+
 # Dependencies
 You need the following dependencies to run LTL_stack:
-* [slugs](https://github.com/VerifiableRobotics/slugs) 
+* [slugs](https://github.com/VerifiableRobotics/slugs). Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/patching_multiRobot) of slugs. Make sure you can execute `slugs` in your terminal.
 * Tkinter:`sudo apt-get install python-tk`
 
 # Tutorial
