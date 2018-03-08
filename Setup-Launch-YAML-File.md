@@ -18,7 +18,7 @@ For the fields in the file:
 * `x_trans` : x translation of the region coordinates. This entry is ignored if there is no region file.
 * `y_trans` : y translation of the region coordinates. This entry is ignored if there is no region file.
 
-##How do you generate another example easily
+## How do you generate another example easily
 With this YAML file, you can automatically generate all the launch files with the following command:
 
 `rosrun controller_executor setup_launch_file_with_yaml.py [yaml_file_dir/yaml_file_name]`
