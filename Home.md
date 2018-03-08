@@ -3,6 +3,7 @@ Welcome to the LTL_stack wiki! Below are some instructions to execute controller
 ## Dependencies
 You need the following dependencies to run LTL_stack:
 * [slugs](https://github.com/VerifiableRobotics/slugs) 
+* Tkinter:`sudo apt-get install python-tk`
 
 ## Tutorial
 ### Try an example
