@@ -1,5 +1,9 @@
 Welcome to the LTL_stack wiki! Below are some instructions to execute controllers synthesized from LTL with ROS.
 
+If you are interested in the theoretical portion of the work, you can refer to this [paper](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjYXRoZXJpbmVrYWl3ZW5nd29uZ3xneDoxNGI5NTY3Njg0YmM2MjYw)[1]. 
+
+_[1] Kai Weng Wong, Hadas Kress-Gazit, From High-level Task Specification to Robot Operating System (ROS) Implementation. IEEE International Conference on Robotic Computing (IRC2017). Taichung, Taiwan. 2017._
+
 # Dependencies
 You need the following dependencies to run LTL_stack:
 * [slugs](https://github.com/VerifiableRobotics/slugs) 
