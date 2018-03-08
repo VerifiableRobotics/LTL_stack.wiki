@@ -1,4 +1,4 @@
-Welcome to the LTL_stack wiki! Below are some instructions to execute controller synthesized from LTL with ROS.
+Welcome to the LTL_stack wiki! Below are some instructions to execute controllers synthesized from LTL with ROS.
 
 # Dependencies
 You need the following dependencies to run LTL_stack:
