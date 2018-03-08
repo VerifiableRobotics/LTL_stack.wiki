@@ -7,9 +7,10 @@ You need the following dependencies to run LTL_stack:
 
 # Tutorial
 ## A. Try an example
-1. Download the repo into your workspace: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
+1. Download the repo into your workspace src folder: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
-3. Try a simple example by running `roslaunch controller_executor simple_all.launch`
+3. Open `LTL_stack/controller_executor/examples/src/simple/simple_all.launch` and make sure you replace `/home/catherine/LTLROS_ws/src` with the directory to `LTL_stack`.
+4. Try a simple example by running `roslaunch controller_executor simple_all.launch`
 
 #### What's in the example folder
 |File | Description|
