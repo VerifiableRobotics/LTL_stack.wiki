@@ -14,9 +14,11 @@ You need the following dependencies to run LTL_stack:
 ![](./pics/turtlesim_example_startup.png)
 
 5. Click the **run_executor** button to start execution (The button turns green). Turtlesim should start spinning.
-6. Now if you click the **sense_object** button (turns green), Turtlesim should stop. Green is True and Red is False here. The grey box indicates the values of each proposition.
+6. Now if you click the **sense_object** button (The button turns green), Turtlesim should stop. Green is True and Red is False here. The grey box indicates the values of each proposition.
  
 ![](./pics/turtlesim_example_stop.png)
+
+7. You are done! If you want to know more about what each file is doing, you can find more information below.
 
 #### What's in the example folder
 |File | Description|
