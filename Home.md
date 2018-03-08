@@ -9,19 +9,18 @@ You need the following dependencies to run LTL_stack:
 ## A. Try an example
 1. Download the repo into your workspace src folder: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
-3. Open `LTL_stack/controller_executor/examples/src/simple/simple_all.launch` and make sure you replace `/home/catherine/LTLROS_ws/src` with the directory to `LTL_stack`.
-4. Try a simple example by running `roslaunch controller_executor simple_all.launch`
+4. Try a simple example by running `roslaunch controller_executor tutorial_all.launch`
 
 #### What's in the example folder
 |File | Description|
 |---| ---|
-|setup_launch_simple.yaml| Config file to automatically generate all the launch files. |
-|simple.slugsin |LTL specification in slugs format. |
-|simple.yaml    | Define how each proposition corresponds to a ROS file. It also specifies the topic of each proposition. |
-|simple_background.launch | Launch nodes other than proposition nodes.	|
-|simple_executor.launch | Take in the LTL specification, synthesize a controller and execute it with slugs. |
-|simple_propositions.launch | Launch all the proposition files as defined in simple.yaml. |
-|simple_all.launch| Launch all the other launch files in the folder. An easy way to start running the example.
+|setup_launch_tutorial.yaml| Config file to automatically generate all the launch files. |
+|tutorial.slugsin |LTL specification in slugs format. |
+|tutorial.yaml    | Define how each proposition corresponds to a ROS file. It also specifies the topic of each proposition. |
+|tutorial_background.launch | Launch nodes other than proposition nodes.	|
+|tutorial_executor.launch | Take in the LTL specification, synthesize a controller and execute it with slugs. |
+|tutorial_propositions.launch | Launch all the proposition files as defined in simple.yaml. |
+|tutorial_all.launch| Launch all the other launch files in the folder. An easy way to start running the example.
 
 
 #### How do you generate another example easily
