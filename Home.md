@@ -38,4 +38,4 @@ You need the following dependencies to run LTL_stack:
 #### Other Useful Information 
 * [[Proposition YAML File|Proposition YAML File]]: YAML file that specifies the correspondance of each proposition to a ROS file/program.
 * [[Setup Launch YAML File|Setup Launch YAML File]]: YAML file needed to automatically generate launch files.
-
+* [[How do you generate another example easily|Setup Launch YAML File#How do you generate another example easily]]
