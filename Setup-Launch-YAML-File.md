@@ -22,3 +22,5 @@ For the fields in the file:
 With this YAML file, you can automatically generate all the launch files with the following command:
 
 `rosrun controller_executor setup_launch_file_with_yaml.py [yaml_file_dir/yaml_file_name]`
+
+Note that you should also populate the [[Proposition YAML File| Proposition YAML File]] before doing so. 
