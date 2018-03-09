@@ -16,3 +16,9 @@ The description of other fields in the file is as follows.
 
 Note that following this convention allows you to easily generate a launch file for all proposition nodes but it is not necessary. 
 
+## Generating Proposition YAML File
+### Option 1: manually writing the file.
+### Option 2: Use an rqt gui to create the file
+
+![](pics/mapping.png)
+
