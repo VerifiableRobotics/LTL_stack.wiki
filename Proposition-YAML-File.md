@@ -25,6 +25,7 @@ Note that following this convention allows you to easily generate a launch file 
 
 ![](pics/mapping.png)
 
-3. To display the entires, load a .slugsin file (A).
-4. Now you should see all the propositions in the .slugsin file in the GUI. From the dropdown box (C), you can choose a  node from those you have started that corresponds to a proposition. 
-5. Afterwards, you also need to specify the topic in the node to communicate with the controller. For inputs, this topic publishes boolean values to the controller. For outputs, the topic subscribes information from the controller.
+3. To display the entires, load a .slugsin file **(A)**.
+4. Now you should see all the propositions in the .slugsin file in the GUI. From the dropdown box **(C)**, you can choose a  node from those you have started that corresponds to a proposition. 
+5. Afterwards, you also need to specify the topic in the node to communicate with the controller **(D)**. For inputs, this topic publishes boolean values to the controller. For outputs, the topic subscribes information from the controller.
+6. Continue this process for all the propositions and save the file at the end **(E)**.
