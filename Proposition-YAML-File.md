@@ -20,5 +20,8 @@ Note that following this convention allows you to easily generate a launch file 
 ### Option 1: manually writing the file.
 ### Option 2: Use an rqt gui to create the file
 
+1. Start all the ROS nodes to connect with the controller (finite-state-machine) synthesized from LTL. Each node should have a topic of type Bool for communication with the controller.
+2. Run `rqt --standalone rqt_grounding_and_analysis`. You should see the gui below.
+
 ![](pics/mapping.png)
 
