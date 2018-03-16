@@ -21,22 +21,22 @@ The GUI also provides suggestions to modify the specification.
 
 # Dependencies
 You need the following dependencies to run LTL_stack:
-* [slugs](https://github.com/VerifiableRobotics/slugs). Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/patching_multiRobot) of slugs. Make sure you can execute `slugs` in your terminal.
+* slugs: Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/patching_multiRobot) of slugs. 
+  - This is the **patching_multiRobot** branch in the repo, not the **master** branch or the official **master** branch. 
+  - Make sure slugs can be found anywhere by adding this line `export PATH=$PATH:</path/to/slugs_src_folder>` to your ~/.bashrc file. Replace `</path/to/slugs_src_folder>` with the path to your slugs/src folder.
 * Tkinter:`sudo apt-get install python-tk`
 
 # Tutorial
 ## A. Try an example
 1. Download the repo into your workspace src folder: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
+3. Make sure the files in LTL_stack are all executable: 
+   `find ~/LTL_stack -type f -exec chmod 755 {} \;`
 4. Try a simple example by running `roslaunch controller_executor tutorial_all.launch`. You should see windows below.
-
 ![](./pics/turtlesim_example_startup.png)
-
 5. Click the **run_executor** button to start execution (The button turns green). Turtlesim should start spinning.
 6. Now if you click the **sense_object** button (The button turns green), Turtlesim should stop. Green is True and Red is False here. The grey box indicates the values of each proposition.
- 
 ![](./pics/turtlesim_example_stop.png)
-
 7. You are done! If you want to know more about what each file is doing, you can find more information below.
 
 #### What's in the example folder
