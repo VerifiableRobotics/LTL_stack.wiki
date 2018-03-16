@@ -21,7 +21,8 @@ The GUI also provides suggestions to modify the specification.
 
 # Dependencies
 You need the following dependencies to run LTL_stack:
-* slugs: Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/patching_multiRobot) of slugs. This is the 'patching_multiRobot' branch in the repo. Make sure you can execute `slugs` in your terminal. 
+* slugs: Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/patching_multiRobot) of slugs. This is the 'patching_multiRobot' branch in the repo. 
+- Make sure you can execute `slugs` in your terminal. 
 * Tkinter:`sudo apt-get install python-tk`
 
 # Tutorial
