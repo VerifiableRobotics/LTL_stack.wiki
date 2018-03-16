@@ -29,7 +29,7 @@ You need the following dependencies to run LTL_stack:
 1. Download the repo into your workspace src folder: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
 3. Make sure the files in LTL_stack are all executable: 
-   `find ~/LTL_stack -type f -exec chmod +755 {} \;`
+   `find ~/LTL_stack -type f -exec chmod 755 {} \;`
 4. Try a simple example by running `roslaunch controller_executor tutorial_all.launch`. You should see windows below.
 
 ![](./pics/turtlesim_example_startup.png)
