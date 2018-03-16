@@ -32,9 +32,7 @@ You need the following dependencies to run LTL_stack:
    `find ~/LTL_stack -type f -exec chmod 755 {} \;`
 4. Make sure slugs can be found anywhere by adding this line `export PATH=$PATH:</path/to/slugs_src_folder>` to your ~/.bashrc file.
 4. Try a simple example by running `roslaunch controller_executor tutorial_all.launch`. You should see windows below.
-
 ![](./pics/turtlesim_example_startup.png)
-
 5. Click the **run_executor** button to start execution (The button turns green). Turtlesim should start spinning.
 6. Now if you click the **sense_object** button (The button turns green), Turtlesim should stop. Green is True and Red is False here. The grey box indicates the values of each proposition.
  
