@@ -1,3 +1,3 @@
-[[Dependencies|wiki#Dependencies]]
+[[Dependencies|Home#dependencies]]
 
-[[Tutorials|wiki#Tutorials]]
+[[Tutorials|Home#tutorials]]
