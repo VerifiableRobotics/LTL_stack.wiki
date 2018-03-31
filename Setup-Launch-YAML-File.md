@@ -10,7 +10,7 @@ For the fields in the file:
 * `destination_folder`: directory to save all the launch files generated.
 * `example_name` : name of your example
 * `yaml_file` : YAML file directory+filename that defines ROS files corresponding to each proposition. See 
-* `LTLMoP_src_dir` : directory to LTLMoP (Not needed if you are not using region files. Put None there.)
+* `LTLMoP_src_dir` : directory to LTLMoP (Not needed if you are not using region files. Put an empty string '' there.)
 * `controller_executor_dir` : directory to the controller_executor folder in LTL_stack
 * `init_region` : if there is a region file above, then you can specify the region that the robot starts in here. This entry is ignored if there is no region file.
 * `rot` : rotation of the region coordinates. This entry is ignored if there is no region file.
