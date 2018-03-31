@@ -7,12 +7,12 @@ In this example, we have one input (environment proposition) `person` and one ou
 
 The description of other fields in the file is as follows.
 
-### REQUIRED for execution
+### REQUIRED for controller execution
 * `node`: name of the proposition node. It does not have to be the same as the proposition.
 * `node_publish_topic`: topic name that this node is publishing to in connection with the provably-correct controller. It follows the format (/example_name/inputs/proposition name in slugs). **(For an environment (input) proposition)**
 * `node_subscribe_topic`: topic name that this node is subscribing to from the provably-correct controller determine an actuation status. It follows the format (/example_name/outputs/proposition name in slugs). **(For a system/robot (output) proposition)**
 
-### REQUIRED for automatic generation of proposition launch file.
+### REQUIRED for automatic generation of proposition launch file
 * `pkg`: package name that the ROS program sits in
 * `filename`: file name of the ROS program
 * `parameters`(optional): if the ROS program is taking in parameters, you can specify them here.
