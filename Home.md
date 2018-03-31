@@ -28,7 +28,7 @@ You need the following dependencies to run LTL_stack:
     2. Make sure slugs can be found anywhere by adding this line `export PATH=$PATH:</path/to/slugs_src_folder>` to your ~/.bashrc file. Replace `</path/to/slugs_src_folder>` with the path to your slugs/src folder.
 * Tkinter:`sudo apt-get install python-tk`
 
-# Tutorial
+# Tutorials
 ## A. Try an example
 1. Download the repo into your workspace src folder: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
