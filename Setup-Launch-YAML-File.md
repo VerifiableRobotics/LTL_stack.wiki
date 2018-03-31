@@ -1,4 +1,4 @@
-By writing a setup launch YAML file (e.g.: [setup_launch_simple.yaml](https://github.com/VerifiableRobotics/LTL_stack/blob/master/controller_executor/examples/simple/setup_launch_simple.yaml)), it allows you to automatically generate all the necessary launch files to start running an example. 
+By writing a setup launch YAML file (e.g.: [setup_launch_simple.yaml](https://github.com/VerifiableRobotics/LTL_stack/blob/master/controller_executor/examples/simple/setup_launch_simple.yaml)), you can automatically generate all the necessary launch files to start running an example. 
 Here is an example YAML file
 
 ![](pics/setup_launch_yaml_example.png)
