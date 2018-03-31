@@ -16,9 +16,9 @@ You need the following dependencies to run LTL_stack:
 * Tkinter:`sudo apt-get install python-tk`
 
 # Tutorials
-### [[A. Try an example|Try an example]]
-### [[B. Writing a proposition node|Writing a proposition node]]
-
+#### [[A. Try an example|Try an example]]
+#### [[B. Writing a proposition node|Writing a proposition node]]
+#### [[C. Generating A New Example|Generating A New Example]]
 
 # Other Useful Information 
 * [[Package Overview|Package Overview]]
