@@ -1,4 +1,3 @@
-## A. Try an example
 1. Download the repo into your workspace src folder: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
 3. Make sure the files in LTL_stack are all executable: 
