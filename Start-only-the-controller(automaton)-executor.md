@@ -2,7 +2,7 @@
 * A specification in .slugsin format
 * A YAML file that specifies the relationship of propositions with topics - [[Proposition YAML File|Proposition YAML File]]. You need to list all the propositions and their corresponding `node_publish_topic`(for inputs) or `node_subscribe topic`(for outputs). 
 
-Below is the simplest YAML file needed.
+Below is the simplest YAML file needed based on the tutorial example.
  
 ![](./pics/prop_with_topic_only.png)
 
