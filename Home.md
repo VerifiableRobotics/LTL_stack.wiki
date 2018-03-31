@@ -6,19 +6,6 @@ If you are interested in the theoretical portion of the work, you can refer to t
 
 _[1] Kai Weng Wong, Hadas Kress-Gazit, From High-level Task Specification to Robot Operating System (ROS) Implementation. IEEE International Conference on Robotic Computing (IRC2017). Taichung, Taiwan. 2017._
 
-# Package Overview
-### slugs_ros
-This is a wrapper of [slugs](https://github.com/VerifiableRobotics/slugs) to send and receive messages with ROS. 
-
-### controller_executor
-You can launch the a controller with slugs easily using this package.
-The controller node then waits for inputs and outputs to the controller.
-
-### rqt_mapping_and_analysis
-This package provides a graphical user interface (GUI) for users to map inputs and outputs of the controller to ROS nodes.
-The GUI also provides suggestions to modify the specification. 
-
-
 # Dependencies
 You need the following dependencies to run LTL_stack:
 * slugs: Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/patching_multiRobot) of slugs. 
@@ -34,6 +21,7 @@ You need the following dependencies to run LTL_stack:
 
 
 # Other Useful Information 
+* [[Package Overview|Package Overview]]
 * [[Proposition YAML File|Proposition YAML File]]: YAML file that specifies the correspondence of each proposition to a ROS file/program.
 * [[Setup Launch YAML File|Setup Launch YAML File]]: YAML file needed to automatically generate launch files.
 * [[How do you generate another example easily|Setup-Launch-YAML-File#how-do-you-generate-another-example-easily]]
