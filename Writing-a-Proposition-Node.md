@@ -35,6 +35,7 @@ if __name__ == "__main__":
         rate.sleep()
 ```
 
+You can start the input node above by first copying the code to a file:`input_node.py`. Then use the command `python input_node.py <node_name> <topic_name>`. Replace `<node_name>` and `<topic_name>` with yours. 
 
 ## Writing an OUTPUT (system) proposition node
 
@@ -83,3 +84,4 @@ if __name__ == "__main__":
 
         rate.sleep()
 ```
+You can start the input node above by first copying the code to a file:`output_node.py`. Then use the command `python output_node.py <node_name> <topic_name>`. Replace `<node_name>` and `<topic_name>` with yours. 
