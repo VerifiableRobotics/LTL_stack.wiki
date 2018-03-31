@@ -18,7 +18,7 @@ You need the following dependencies to run LTL_stack:
 # Tutorials
 #### [[A. Try an example|Try an example]]
 #### [[B. Write a proposition node|Write a proposition node]]
-#####[[C. Start only the controller(automaton) executor|Start only the controller(automaton) executor]]
+#### [[C. Start only the controller(automaton) executor|Start only the controller(automaton) executor]]
 #### [[D. Create A New Example|Create A New Example]]
 
 # Other Useful Information 
