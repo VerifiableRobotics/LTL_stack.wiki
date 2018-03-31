@@ -53,6 +53,7 @@ You need the following dependencies to run LTL_stack:
 |tutorial_all.launch| Launch all the other launch files in the folder. An easy way to start running the example.
 
 ## Other Useful Information 
-* [[Proposition YAML File|Proposition YAML File]]: YAML file that specifies the correspondance of each proposition to a ROS file/program.
+* [[Writing a proposition node|Writing a proposition node]]
+* [[Proposition YAML File|Proposition YAML File]]: YAML file that specifies the correspondence of each proposition to a ROS file/program.
 * [[Setup Launch YAML File|Setup Launch YAML File]]: YAML file needed to automatically generate launch files.
 * [[How do you generate another example easily|Setup-Launch-YAML-File#how-do-you-generate-another-example-easily]]
