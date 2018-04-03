@@ -15,11 +15,13 @@ You need the following dependencies to run LTL_stack:
     2. Make sure slugs can be found anywhere by adding this line `export PATH=$PATH:</path/to/slugs_src_folder>` to your ~/.bashrc file. Replace `</path/to/slugs_src_folder>` with the path to your slugs/src folder.
 * Tkinter:`sudo apt-get install python-tk`
 
-# Tutorials
+# Tutorials with ROS
 #### [[A. Try an example|Try an example]]
 #### [[B. Write a proposition node|Write a proposition node]]
 #### [[C. Start only the controller(automaton) executor|Start only the controller(automaton) executor]]
 #### [[D. Create a new example|Create A New Example]]
+
+# Tutorials without ROS (SLUGS only)
 
 # Other Useful Information 
 * [[Package Overview|Package Overview]]
