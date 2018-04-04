@@ -52,7 +52,7 @@ while count < 100:
     sock.sendto(MESSAGE, (UDP_IP, UDP_PORT))
 ```
 
-6. Now open another terminal run input_broadcaster_example.py with `python input_broadcaster_example.py`. We are sending input valuations to the Executor. You should see input and output valuations on the Monitor GUI, and output dictionaries from the terminal of `input_broadcaster_example.py`.
+6. Now open another terminal run input_broadcaster_example.py with `python input_broadcaster_example.py`. We are sending input valuations to the Executor. You should see input and output valuations on the Monitor GUI, and output dictionaries from the terminal of **input_broadcaster_example.py**.
 
-7. With the current setup, the Executor expects inputs from port 5010 and broadcasts outputs to port 5005. You can add more connections by editing the `executor_standalone.py` file.
+7. With the current setup, the Executor expects inputs from port 5010 and broadcasts outputs to port 5005. You can add more connections by editing the **executor_standalone.py** file.
 
