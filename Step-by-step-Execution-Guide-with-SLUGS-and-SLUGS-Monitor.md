@@ -5,6 +5,7 @@ This example provides a standalone execution of SLUGS with a GUI for you to visu
 ```
 python executor_standalone.py --ltl_filename  ~/LTL_stack/controller_executor/examples/tutorial/tutorial.slugsin --option interactiveStrategy --wait_for_init_env 0
 ```
+Replace the directory to the tutorial.slugsin with yours.
 3. Open a new terminal and run the Monitor with `python proposition_monitor_standalone.py`
 4. The Executor is now waiting for incoming inputs.
 Create and save the following script as **output_listener_example.py**
@@ -40,16 +41,20 @@ print "UDP target port:", UDP_PORT
 sock = socket.socket(socket.AF_INET, # Internet
                      socket.SOCK_DGRAM) # UDP
 
-# test broadcast with tutorial example
+# test broadbast with firefighting example
 #MESSAGE = "'00'" # STR MSG
-MESSAGE = str({'person':0, 'sense_object':0}) # DICT MSG
-print "message:", MESSAGE
+MESSAGE1 = str({'person':0, 'sense_object':0}) # DICT MSG
+MESSAGE2 = str({'person':0, 'sense_object':1}) # DICT MSG
+
+print "message1:", MESSAGE1
+print "message2:", MESSAGE2
 
 count = 0
 while count < 100:
     count +=1
     print count
-    sock.sendto(MESSAGE, (UDP_IP, UDP_PORT))
+    sock.sendto(MESSAGE1, (UDP_IP, UDP_PORT))
+    sock.sendto(MESSAGE2, (UDP_IP, UDP_PORT))
 ```
 
 6. Now open another terminal run input_broadcaster_example.py with `python input_broadcaster_example.py`. We are sending input valuations to the Executor. You should see input and output valuations on the Monitor GUI, and output dictionaries from the terminal of **input_broadcaster_example.py**.
