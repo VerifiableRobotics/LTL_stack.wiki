@@ -5,10 +5,9 @@ This example provides a standalone execution of SLUGS with a GUI for you to visu
 3. Run the Monitor with 'python proposition_monitor_standalone.py'
 4. The executor is now waiting for incoming inputs.
 Create and save the following script as **input_listener_example.py**
+
 ```python
-import socketCreate and save the following script as **output_broadcaster_example.py**
-```python
-import socket
+import socket_output_broadcaster_example
 
 # socket setup to communicate with executor standalone
 UDP_IP = "127.0.0.1"
@@ -31,11 +30,15 @@ while count < 100:
     sock.sendto(MESSAGE, (UDP_IP, UDP_PORT))
 ```
 
-5.
+5. Create and save the following script as **output_broadcaster_example.py**
+
+```python
+import socket
 
 # socket to communicate with executor
 UDP_IP = "127.0.0.1"
-UDP_PORT = 5005
+UDP_PORT = 5005```python
+import socket
 
 sock = socket.socket(socket.AF_INET, # Internet
                      socket.SOCK_DGRAM) # UDP
