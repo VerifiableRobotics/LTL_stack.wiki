@@ -8,8 +8,8 @@ _[1] Kai Weng Wong, Hadas Kress-Gazit, From High-level Task Specification to Rob
 
 # System Requirements
 The current repo works on 
-*Mac (tested without ROS) 
-*Ubuntu (tested with/without ROS).
+* Mac (standalone version) 
+* Ubuntu (standalone version and ROS version).
 
 # Dependencies
 You need the following dependencies to run LTL_stack:
