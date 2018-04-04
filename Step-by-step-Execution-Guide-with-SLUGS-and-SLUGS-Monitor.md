@@ -3,7 +3,7 @@ This example provides a standalone execution of SLUGS with a GUI for you to visu
 1. Go into the directory of the package slugs_ros: `~/LTL_stack/slugs_ros/src/slugs_ros`
 2. Run the Executor with 
 ```
-python executor_standalone.py --ltl_filename  ~/LTL_stack/controller_executor/examples/firefighting/firefighting.slugsin --option interactiveStrategy --wait_for_init_env 0
+python executor_standalone.py --ltl_filename  ~/LTL_stack/controller_executor/examples/tutorial/tutorial.slugsin --option interactiveStrategy --wait_for_init_env 0
 ```
 3. Open a new terminal and run the Monitor with `python proposition_monitor_standalone.py`
 4. The Executor is now waiting for incoming inputs.
@@ -40,9 +40,9 @@ print "UDP target port:", UDP_PORT
 sock = socket.socket(socket.AF_INET, # Internet
                      socket.SOCK_DGRAM) # UDP
 
-# test broadbast with firefighting example
+# test broadcast with tutorial example
 #MESSAGE = "'00'" # STR MSG
-MESSAGE = str({'person':0, 'hazardous_item':0}) # DICT MSG
+MESSAGE = str({'person':0, 'sense_object':0}) # DICT MSG
 print "message:", MESSAGE
 
 count = 0
