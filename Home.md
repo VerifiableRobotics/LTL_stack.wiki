@@ -27,7 +27,7 @@ You need the following dependencies to run LTL_stack:
 #### [[D. Create a new example|Create A New Example]]
 
 # Tutorials without ROS (SLUGS only)
-
+#### [[Step by step Execution Guide with SLUGS and SLUGS Monitor|Step by step Execution Guide with SLUGS and SLUGS Monitor]]
 # Other Useful Information 
 * [[Package Overview|Package Overview]]
 * [[Proposition YAML File|Proposition YAML File]]: YAML file that specifies the correspondence of each proposition to a ROS file/program.
