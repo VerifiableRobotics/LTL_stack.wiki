@@ -6,6 +6,11 @@ If you are interested in the theoretical portion of the work, you can refer to t
 
 _[1] Kai Weng Wong, Hadas Kress-Gazit, From High-level Task Specification to Robot Operating System (ROS) Implementation. IEEE International Conference on Robotic Computing (IRC2017). Taichung, Taiwan. 2017._
 
+# System Requirements
+The current repo works on 
+*Mac (tested without ROS) 
+*Ubuntu (tested with/without ROS).
+
 # Dependencies
 You need the following dependencies to run LTL_stack:
 * slugs: Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/patching_multiRobot) of slugs. 
