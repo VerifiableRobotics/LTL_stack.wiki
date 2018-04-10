@@ -14,7 +14,7 @@ The current repo works on
 # Dependencies
 You need the following dependencies to run LTL_stack:
 * slugs: Download and compile this [version](https://github.com/wongkaiweng/slugs/tree/LTL_stack) of slugs. 
-  - `git clone -b LTL_stack https://git@github.com/wongkaiweng/LTL_stack.git`
+  - `git clone -b LTL_stack https://git@github.com/wongkaiweng/slugs.git`
   - This is the **LTL_stack** branch in the repo, not the **master** branch or the official **master** branch.
   - Instructions:
     1. Compile slugs by running `make` in the 'slugs/src' directory. 
