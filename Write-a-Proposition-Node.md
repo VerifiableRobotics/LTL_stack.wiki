@@ -67,6 +67,8 @@ if __name__ == "__main__":
     args, unknown = parser.parse_known_args()
 
     rospy.init_node(args.node_name)
+    rate = rospy.Rate(10) # set publish rate
+
     a = OutputProcess()
 
     # subsribe to an output proposition topic
