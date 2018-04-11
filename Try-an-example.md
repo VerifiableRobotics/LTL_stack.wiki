@@ -1,7 +1,8 @@
 1. Download the repo into your workspace src folder: `git clone https://github.com/VerifiableRobotics/LTL_stack.git`
 2. `catkin_make` your workspace to make sure LTL_stack can be found.
 3. Make sure the files in LTL_stack are all executable: 
-   `find ~/LTL_stack -type f -exec chmod 755 {} \;`
+   `find <dir to LTL_stack> -type f -exec chmod 755 {} \;`
+   `<dir to LTL_stack>` is the directory to your LTL_stack folder.
 4. Try a simple example by running `roslaunch controller_executor tutorial_all.launch`. You should see windows below.
 ![](./pics/turtlesim_example_startup.png)
 5. Click the **run_executor** button to start execution (The button turns green). Turtlesim should start spinning.

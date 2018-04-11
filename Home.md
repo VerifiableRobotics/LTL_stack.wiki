@@ -6,10 +6,16 @@ If you are interested in the theoretical portion of the work, you can refer to t
 
 _[1] Kai Weng Wong, Hadas Kress-Gazit, From High-level Task Specification to Robot Operating System (ROS) Implementation. IEEE International Conference on Robotic Computing (IRC2017). Taichung, Taiwan. 2017._
 
+# Versions
+* Standalone: running without ROS
+* ROS: running with ROS 
+
 # System Requirements
 The current repo works on 
 * Mac (standalone version) 
 * Ubuntu (standalone version and ROS version).
+
+
 
 # Dependencies
 You need the following dependencies to run LTL_stack:
@@ -17,8 +23,12 @@ You need the following dependencies to run LTL_stack:
   - `git clone -b LTL_stack https://git@github.com/wongkaiweng/slugs.git`
   - This is the **LTL_stack** branch in the repo, not the **master** branch or the official **master** branch.
   - Instructions:
-    1. Compile slugs by running `make` in the 'slugs/src' directory. 
-    2. Make sure slugs can be found anywhere by adding this line `export PATH=$PATH:</path/to/slugs_src_folder>` to your ~/.bashrc file. Replace `</path/to/slugs_src_folder>` with the path to your slugs/src folder.
+    1. Install boost
+       - Mac - brew    : `brew install boost`. See [link](https://stackoverflow.com/questions/104322/how-do-you-install-boost-on-macos).
+       - Mac - MacPorts: `sudo port install boost`. See [link](https://stackoverflow.com/questions/104322/how-do-you-install-boost-on-macos).
+       - Ubuntu: `sudo apt-get install libboost-all-dev`. See [link](https://stackoverflow.com/questions/12578499/how-to-install-boost-on-ubuntu).
+    2. Compile slugs by running `make` in the 'slugs/src' directory. 
+    3. Make sure slugs can be found anywhere by adding this line `export PATH=$PATH:</path/to/slugs_src_folder>` to your ~/.bashrc file. Replace `</path/to/slugs_src_folder>` with the path to your slugs/src folder.
 * Tkinter:`sudo apt-get install python-tk`
 
 # Tutorials with ROS (ROS version)

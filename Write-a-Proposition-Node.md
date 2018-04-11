@@ -22,7 +22,7 @@ if __name__ == "__main__":
 
     # Set up publisher to an input topic
     # e.g: arg.node_publish_topic = "example_name/inputs/input_name"
-    pub = rospy.Publisher(arg.node_publish_topic, std_msgs.msg.Bool, queue_size=10)
+    pub = rospy.Publisher(args.node_publish_topic, std_msgs.msg.Bool, queue_size=10)
     rate = rospy.Rate(10) # set publish rate
 
     while not rospy.is_shutdown():
@@ -67,6 +67,8 @@ if __name__ == "__main__":
     args, unknown = parser.parse_known_args()
 
     rospy.init_node(args.node_name)
+    rate = rospy.Rate(10) # set publish rate
+
     a = OutputProcess()
 
     # subsribe to an output proposition topic
